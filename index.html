@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine’s Day Vishuu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('photo1.jpeg.jpeg') center/cover no-repeat fixed;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.6rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 360px;
+  margin: auto;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.message {
+  font-size: 1.2rem;
+  line-height: 2;
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 20px;
+  white-space: pre-line;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 22px;
+  animation: floatUp 7s linear infinite;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-120vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <h2>My Love, Vishuu 💕</h2>
+
+  <div class="gallery">
+    <img src="photo1.jpeg.jpeg">
+    <img src="photo2.jpeg.jpeg">
+  </div>
+
+  <div class="message">
+Happy Valentines day Love ❤️  
+
+This is the small surprise I can give you now, rest we'll see...!  
+I dont think youll get surprised by this but I created it with all my heart, which you dont have at all..  
+Hahahaha jokes apart 🤭  
+
+I begin a while that we started talking with each other, I do remember everything which happened between us, I know that you wont remember anything as I do.  
+
+We became much closer within few days itself, it didnt take us more time to connect with each other. At that time my only desire was to talk and spend some time with you but it didnt happen.  
+
+At the end we got married. I cant say that it was an easy way though. In this past 6 months of our journey I started realizing everything — how important life is to live together and to stay together.  
+
+Its not an easy thing for me to accept everything after marriage, its a mixed emotion and a roller coaster too.  
+
+Coming to you… you may love me as I do, but if you start expressing your feelings then I will feel more happy and I’ll be at cloud nine for sure.  
+
+I always say that I hate you, I wont love you… but I do love you beyond everything.  
+
+Sometimes you behave like you wont love me, you dont even care for me. But I’m also the same person like others who feels that ma ayana tho ala undali, ela undali, time spend cheyali, happy ga undali ani.  
+
+I wont expect anything from you rather than this. Sometimes you may hurt me, feel sad or disappointed… but show some love, show some care. Not some — I want more, more and even moreee…!  
+
+At the end I wanna say that you are my everything, you’re my top priority.  
+Stay happy with me. We’ll build our future with all the happiness of each other.  
+
+I love you infinitely… endlesslyyy ❤️
+  </div>
+
+  <footer>
+    — Yours always, <strong>Indhuuu ❤️</strong>
+  </footer>
+</div>
+
+<!-- 🎵 BACKGROUND MUSIC -->
+<audio autoplay loop>
+  <source src="mundhinam.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const hearts = ["❤️","💖","💕","💘","💞"];
+setInterval(() => {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerText = hearts[Math.floor(Math.random()*hearts.length)];
+  h.style.left = Math.random()*100 + "vw";
+  h.style.fontSize = (Math.random()*14 + 18) + "px";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 7000);
+}, 300);
+</script>
+
+</body>
+</html>
